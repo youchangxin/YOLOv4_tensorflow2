@@ -1,3 +1,5 @@
+
+
 # YOLOv4_tensorflow2.x
 [![license](https://img.shields.io/github/license/mashape/apistatus.svg)](LICENSE)
 
@@ -35,7 +37,7 @@ A minimal TensorFlow2.x implementation of YOLOv4.
                 |——SegmentationObject
 ```
 1. Download the [PASCAL VOC 2012 dataset](http://host.robots.ox.ac.uk/pascal/VOC/).
-2. Unzip the file and place it in the 'dataset' folder, make sure the directory is like this : 
+2. Unzip the file and place it in the `data/dataset` folder, making sure the directory structure matches the tree above:
 3. Run ./data/write_voc_to_txt.py to generate voc2012.txt, which operation is essential. 
 4. Run train.py
 
